@@ -7,6 +7,7 @@
 
 This Chocolatey package preserves SEPAND for modern Windows systems by providing a convenient launcher that runs it in DOSBox-X.
 
+![SEPAND Splash Screen](images/sepand-splash-screen.png)
 ---
 
 ## 📦 Quick Install
@@ -71,12 +72,18 @@ After installation, SEPAND launches in DOSBox-X:
 sepand
 ```
 
+![SEPAND Help Screen](images/sepand-help-screen.png)
+
 ### Features
 
 1. **TSR Loading**: SEPAND loads as a resident program (37,056 bytes)
 2. **Configuration Menu**: Press **both SHIFT keys simultaneously** to open settings
 3. **Mode Switching**: Toggle between Farsi and English printer output
 4. **Font Download**: Downloads IranSystem fonts to printer via LPT1
+
+![SEPAND Configuration Menu](images/sepand-config-menu.png)
+
+*Configuration menu accessed by pressing both SHIFT keys*
 
 ### Configuration Options
 
@@ -164,6 +171,10 @@ Inside DOSBox-X:
 ```dos
 mem /c
 ```
+
+![SEPAND Memory Usage](images/sepand-memory-usage.png)
+
+*Output of `mem /c` showing SEPAND loaded as TSR*
 
 Look for "SEPAND" in the memory list (37,056 bytes).
 

@@ -10,7 +10,14 @@ tools/*/
 # Windows
 Thumbs.db
 Desktop.ini
-*.png
+
+# Images/Screenshots (if large; commit small ones)
+# *.png
+
+# But ignore these specific patterns
+page*.png
+screenshot*.png
+temp*.png
 
 # Editors
 .vs/
