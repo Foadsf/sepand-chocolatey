@@ -80,6 +80,19 @@ sepand
 2. **Configuration Menu**: Press **both SHIFT keys simultaneously** to open settings
 3. **Mode Switching**: Toggle between Farsi and English printer output
 4. **Font Download**: Downloads IranSystem fonts to printer via LPT1
+5. **Multiple Font Styles**: Supports various Persian fonts (Bold, Fancy, Piroozeh, Thin)
+6. **Graphics Modes**: SAHER graphics mode and standard graphics mode
+7. **Database Integration**: Programmable API for DBase, FoxPro, and FoxBase via SEPAND.BIN
+8. **Printer Options**:
+   - Support for 9-pin and 24-pin EPSON printers
+   - Multiple printer ports (LPT1-4)
+   - Bidirectional text support
+9. **Additional Features**:
+   - Screen saver functionality
+   - Keyboard sound toggle
+   - Fast/normal keyboard layouts
+   - EGA to VGA conversion
+   - Display on/off control
 
 ![SEPAND Configuration Menu](images/sepand-config-menu.png)
 
@@ -143,6 +156,52 @@ SEPAND/
 ├── PARS.FXP        Unknown compiled file
 └── PARS.ERR        Error log
 ```
+
+---
+
+## 🔧 Advanced Features
+
+### Database Integration (SEPAND.BIN)
+
+SEPAND includes a programmable interface for database applications (DBase, FoxPro, FoxBase). After loading SEPAND, you can use:
+
+```foxpro
+LOAD SEPAND
+CALL SEPAND WITH '<command>'
+```
+
+**Available Commands** (Farsi):
+- `نمایش اعداد فارسی` / `نمایش اعداد لاتین` - Number display mode
+- `خط توپر` / `خط فانتزی` / `خط پیروزه` / `خط نازک` - Font styles
+- `گرافیک ساحر` / `گرافیک استاندارد` - Graphics modes
+- `چراغ خاموش` / `چراغ روشن` - Light on/off
+- `تایپ حروف فارسی` / `تایپ حروف لاتین` - Typing mode
+- `تایپ اعداد فارسی` / `تایپ اعداد لاتین` - Number typing mode
+- `صدای کلیدها روشن` / `صدای کلیدها خاموش` - Keyboard sounds
+- `چاپگر فارسی فعال` / `چاپگر فارسی غیرفعال` - Printer activation
+- `چاپ اعداد فارسی` / `چاپ اعداد لاتین` - Number printing mode
+- `چاپگر 24 سوزنه` / `چاپگر 9 سوزنه` - Printer type
+- `درگاه اتصال چاپگر 1-4` - Printer port selection
+- `ارسال علائم به چاپگر` - Send symbols to printer
+- `محافظ نمایشگر روشن` / `محافظ نمایشگر خاموش` - Screen saver
+- `صفحه کلید سریع` / `صفحه کلید معمولی` - Keyboard speed
+- `تبدیل VGA به EGA` - Display conversion
+- `صفحه نمایشگر خاموش` / `صفحه نمایشگر روشن` - Display on/off
+- `ساحر فعال` / `ساحر غیرفعال` - SAHER enable/disable
+
+### Font Styles
+
+SEPAND supports multiple Persian font styles:
+- **خط توپر (Bold)**: Heavy/bold Persian characters
+- **خط فانتزی (Fancy)**: Decorative font style
+- **خط پیروزه (Piroozeh)**: Named font style
+- **خط نازک (Thin)**: Light/thin characters
+
+### Printer Configuration
+
+- **9-pin printers**: `چاپگر 9 سوزنه`
+- **24-pin printers**: `چاپگر 24 سوزنه` (higher quality)
+- **Port selection**: LPT1, LPT2, LPT3, or LPT4
 
 ---
 
