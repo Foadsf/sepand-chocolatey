@@ -48,11 +48,20 @@ exit /b 1
 
 :found
 REM Get the directory where Chocolatey installs this package
-set "_SEPAND_ROOT=%~dp0tools\SEPAND"
+set "_SEPAND_ROOT=%~dp0SEPAND"
 
-REM Launch DOSBox-X with minimal configuration
+REM Launch DOSBox-X with compatibility settings for SEPAND
+REM Minimal configuration to avoid "No byte handler" memory fault errors
 REM No printer emulation to avoid DOSBox-X bug #3551
 "%_DBX%" ^
+  -set "output=opengl" ^
+  -set "cpu core=normal" ^
+  -set "cpu cputype=386_slow" ^
+  -set "cpu cycles=3000" ^
+  -set "dosbox machine=svga_et4000" ^
+  -set "dosbox memsize=4" ^
+  -set "xms=false" ^
+  -set "ems=false" ^
   -c "mount c \"%CD%\"" ^
   -c "mount d \"%_SEPAND_ROOT%\"" ^
   -c "c:" ^
