@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>sepand</id>
+    <version>2.1.0</version>
+    <title>SEPAND - Farsi Font Downloader for DOS</title>
+    <authors>Vahid Alimardani</authors>
+    <owners>Foadsf</owners>
+    <projectUrl>https://github.com/Foadsf/sepand-chocolatey</projectUrl>
+    <projectSourceUrl>https://github.com/Foadsf/sepand-chocolatey</projectSourceUrl>
+    <packageSourceUrl>https://github.com/Foadsf/sepand-chocolatey</packageSourceUrl>
+    <docsUrl>https://github.com/Foadsf/sepand-chocolatey#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/Foadsf/sepand-chocolatey/issues</bugTrackerUrl>
+    <description>SEPAND (سپند) is a historical MS-DOS resident program (TSR) for downloading Farsi (Persian) character sets to EPSON-compatible printers (ESC/P2 standard). Originally named SAHER (ساحر), it was developed by Vahid Alimardani as a personal project while learning x86 assembly language.
+
+This package provides a convenient launcher that runs SEPAND in DOSBox-X with proper configuration. The launcher automatically mounts your current directory as C: and the SEPAND installation as D:, then loads the TSR with optimal parameters.
+
+Features:
+- Downloads Farsi fonts to EPSON ESC/P2 printers
+- Hotkey (both SHIFT keys) to switch between Farsi and English
+- Supports IranSystem character encoding
+- Uses only 37KB of conventional memory
+- TSR (Terminate and Stay Resident) architecture
+
+Simply run 'sepand' from any directory to start the program. Press both SHIFT keys simultaneously to access the configuration menu.
+
+This is a historical preservation package maintaining Persian computing heritage from the early 1990s.</description>
+    <summary>MS-DOS Farsi font downloader for EPSON printers (TSR)</summary>
+    <tags>dos persian farsi printer font iran dosbox-x historical preservation tsr admin</tags>
+    <licenseUrl>https://github.com/Foadsf/sepand-chocolatey#license</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <dependencies>
+      <dependency id="dosbox-x" version="2024.3.1" />
+    </dependencies>
+    <releaseNotes>## Version 2.1.0
+- Initial Chocolatey package release
+- Automatic DOSBox-X detection from multiple sources
+- Minimal configuration for maximum compatibility
+- Works from any directory
+- Historical preservation of SEPAND version 2.1</releaseNotes>
+  </metadata>
+  <files>
+    <file src="sepand-launcher.bat" target="" />
+    <file src="tools\**" target="tools" exclude="**\.git;**\.gitignore" />
+  </files>
+</package>

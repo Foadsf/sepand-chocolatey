@@ -1,0 +1,26 @@
+# Chocolatey package artifacts
+*.nupkg
+*.nuspec.backup
+
+# Build artifacts
+tools/*.zip
+tools/*/
+!tools/SEPAND/
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.png
+
+# Editors
+.vs/
+.vscode/
+*.swp
+*~
+
+# Testing artifacts
+repomix-output.xml
+*.log
+
+# Sandbox-specific
+# _Sandbox*/

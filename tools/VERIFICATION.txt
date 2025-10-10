@@ -1,0 +1,54 @@
+VERIFICATION
+
+SEPAND v2.1 is downloaded from GitHub releases:
+https://github.com/Foadsf/sepand-chocolatey/releases/download/v2.1.0/SEPAND.zip
+
+To verify the download:
+
+1) Download the ZIP manually from the GitHub releases page
+2) Compute the SHA256 hash:
+   - PowerShell: Get-FileHash -Algorithm SHA256 SEPAND.zip
+   - Expected: [WILL BE UPDATED AFTER RELEASE]
+
+3) The checksum is also specified in chocolateyinstall.ps1
+
+CONTENTS:
+
+The archive contains:
+- SEPAND.EXE (main TSR executable)
+  Size: 37,056 bytes
+- SEPAND.BIN (character data)
+- SEPAND.OVL (overlay file)
+- SEPAND.info (information file)
+- PARS.BAT (batch launcher)
+- PARS.FXP (compiled data)
+- PARS.ERR (error log)
+- launch_sepand.bat (DOSBox-X launcher)
+- page1.png (screenshot)
+
+ORIGINAL AUTHOR:
+
+SEPAND (originally named SAHER) was created circa 1992-1994 by Vahid Alimardani
+as a personal project while learning x86 assembly language.
+
+LinkedIn: https://www.linkedin.com/in/vahid-alimardani-769684165/
+
+Distributed by Paymaan Jafari of PALAPAL Amiga Programmers Group, Tehran, Iran.
+
+LAUNCHER:
+
+The Chocolatey package includes a launcher batch file that:
+- Detects DOSBox-X installation from multiple sources
+- Configures minimal settings for maximum compatibility
+- Mounts the current directory as C: and SEPAND files as D:
+- Automatically launches SEPAND with /n/d25 parameters
+
+No printer emulation is enabled to avoid DOSBox-X bug #3551.
+No system changes are made beyond Chocolatey package files.
+
+HISTORICAL PRESERVATION:
+
+This package is maintained for historical preservation purposes to keep
+SEPAND accessible on modern Windows systems. The original software was
+distributed as freeware in Iran with redistribution allowed as long as
+the archive content remains unchanged.
