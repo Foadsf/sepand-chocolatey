@@ -45,7 +45,7 @@ $params = @{
     PackageName  = 'sepand'
     Url          = 'https://github.com/Foadsf/sepand-chocolatey/releases/download/v2.1.0/SEPAND.zip'
     FileFullPath = (Join-Path $toolsDir 'SEPAND.zip')
-    Checksum     = 'PLACEHOLDER_HASH'
+    Checksum     = '7602F57EA47E992C196F88A0FB6436B493F52478BAB85B2EF388E601DE06B8BA'
     ChecksumType = 'sha256'
 }
 

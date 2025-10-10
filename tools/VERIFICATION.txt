@@ -8,7 +8,7 @@ To verify the download:
 1) Download the ZIP manually from the GitHub releases page
 2) Compute the SHA256 hash:
    - PowerShell: Get-FileHash -Algorithm SHA256 SEPAND.zip
-   - Expected: [WILL BE UPDATED AFTER RELEASE]
+   - Expected: 7602F57EA47E992C196F88A0FB6436B493F52478BAB85B2EF388E601DE06B8BA
 
 3) The checksum is also specified in chocolateyinstall.ps1
 
