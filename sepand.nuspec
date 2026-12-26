@@ -2,12 +2,11 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>sepand</id>
-    <version>2.1.0</version>
+    <version>2.1.0.20261226</version>
     <title>SEPAND - Farsi Font Downloader for DOS</title>
     <authors>Vahid Alimardani</authors>
     <owners>Foadsf</owners>
     <projectUrl>https://github.com/Foadsf/sepand-chocolatey</projectUrl>
-    <projectSourceUrl>https://github.com/Foadsf/sepand-chocolatey</projectSourceUrl>
     <packageSourceUrl>https://github.com/Foadsf/sepand-chocolatey</packageSourceUrl>
     <docsUrl>https://github.com/Foadsf/sepand-chocolatey#readme</docsUrl>
     <bugTrackerUrl>https://github.com/Foadsf/sepand-chocolatey/issues</bugTrackerUrl>
@@ -32,7 +31,11 @@ This is a historical preservation package maintaining Persian computing heritage
     <dependencies>
       <dependency id="dosbox-x" version="2024.3.1" />
     </dependencies>
-    <releaseNotes>## Version 2.1.0
+    <releaseNotes>## Version 2.1.0.20261226
+- Removed duplicate projectSourceUrl (CPMR0041)
+- Added strict launcher check and temporary ZIP cleanup during install
+
+## Version 2.1.0
 - Initial Chocolatey package release
 - Automatic DOSBox-X detection from multiple sources
 - Minimal configuration for maximum compatibility

@@ -53,7 +53,9 @@ Get-ChocolateyWebFile @params
 
 # Extract to SEPAND directory
 $extractPath = Join-Path $toolsDir 'SEPAND'
-Get-ChocolateyUnzip -FileFullPath (Join-Path $toolsDir 'SEPAND.zip') -Destination $extractPath
+$zipPath = Join-Path $toolsDir 'SEPAND.zip'
+Get-ChocolateyUnzip -FileFullPath $zipPath -Destination $extractPath
+Remove-Item -LiteralPath $zipPath -Force -ErrorAction SilentlyContinue
 
 # Create .ignore files to prevent Chocolatey from shimming executables
 $ignoreFiles = @(
@@ -83,6 +85,5 @@ if (Test-Path $sourceLauncher) {
     Write-Host "Press both SHIFT keys simultaneously inside DOSBox-X to access configuration menu."
 }
 else {
-    Write-Warning "Launcher batch file not found at: $sourceLauncher"
-    Write-Warning "Shim will not be created. Installation incomplete."
+    throw "Launcher batch file not found at: $sourceLauncher"
 }
